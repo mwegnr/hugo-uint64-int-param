@@ -1,6 +1,6 @@
 ---
 title: Homepage
+test_param_int: 4
 
 ---
 
-[News test page](about-us/news)

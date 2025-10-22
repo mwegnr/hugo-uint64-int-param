@@ -1,0 +1,12 @@
+{{ define "main" }}
+  <h1 class="visually-hidden">{{ .Title }}</h1>
+  <section class="post-content">{{ .Content }}</section>
+
+  {{ $test_date := time.Now }}
+  Date: {{ $test_date | time.Format ":date_medium" }}<br>
+  Date + 2: {{ $test_date.AddDate 0 0 2 | time.Format ":date_medium" }}<br>
+  Date + Param.test_param_int: {{ $test_date.AddDate 0 0 (.Params.test_param_int) | time.Format ":date_medium" }}<br>
+  {{ .Params.test_param_int }}
+
+
+{{ end }}

@@ -4,7 +4,7 @@ FROM node:lts-bookworm
 ARG HUGO=hugo_extended
 
 # renovate: datasource=github-releases depName=gohugoio/hugo
-ARG HUGO_VERSION=0.147.6
+ARG HUGO_VERSION=0.152.0
 
 RUN apt-get update && \
     apt-get -y install wget ca-certificates openssl tzdata git
